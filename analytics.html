@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Learning Analytics | AI Tutor</title>
+    <link rel="stylesheet" href="analytics.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="analytics-container">
+
+    <header>
+        📊 Learning Analytics Dashboard
+    </header>
+
+    <section class="cards">
+        <div class="stat-card">
+            <h3>Accuracy</h3>
+            <p id="accuracy">0%</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Level</h3>
+            <p id="level">-</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Study Time</h3>
+            <p>3.5 hrs</p>
+        </div>
+    </section>
+
+    <section class="charts">
+        <div class="chart-box">
+            <canvas id="performanceChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <canvas id="topicChart"></canvas>
+        </div>
+    </section>
+
+</div>
+
+<script src="analytics.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Tutor Chat</title>
+    <link rel="stylesheet" href="tutor.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <header class="chat-header">
+        🤖 AI Tutor <span id="level"></span>
+    </header>
+
+    <div class="chat-box" id="chatBox">
+        <div class="message bot">
+            Hi 👋 I’m your AI Tutor. Ask me anything!
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" id="userInput" placeholder="Ask your doubt here...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+</div>
+
+<script src="tutor.js"></script>
+</body>
+</html>

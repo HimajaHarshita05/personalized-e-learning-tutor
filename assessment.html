@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Skill Assessment</title>
+    <link rel="stylesheet" href="assessment.css">
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>📊 Skill Assessment</h1>
+    <p>Answer honestly. This helps AI personalize your learning.</p>
+
+    <div class="question-box">
+        <h3 id="question"></h3>
+
+        <div class="options">
+            <button onclick="checkAnswer(0)" id="opt0"></button>
+            <button onclick="checkAnswer(1)" id="opt1"></button>
+            <button onclick="checkAnswer(2)" id="opt2"></button>
+            <button onclick="checkAnswer(3)" id="opt3"></button>
+        </div>
+    </div>
+
+    <p class="progress">Question <span id="qno">1</span>/5</p>
+</div>
+
+<script src="assessment.js"></script>
+</body>
+</html>
